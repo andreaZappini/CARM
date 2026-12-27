@@ -1,0 +1,4 @@
+
+OWASP top 10 -> https://api-security.owasp.org/editions/2023/en/0x11-t10/
+BOLA -> https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/
+Broken Authentication -> https://api-security.owasp.org/editions/2023/en/0xa2-broken-authentication/
