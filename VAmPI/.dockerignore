@@ -2,3 +2,9 @@ Dockerfile
 .dockerignore
 README.md
 docker-compose.yaml
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
